@@ -14,6 +14,7 @@ m.youtube.com##.ytAttributedStringWhiteSpacePreWrap.chatInputViewModelChatDiscla
 www.google.com##div.OS7YA:nth-of-type(4)
 www.google.com###tsuid_0TDsaqrrEqqTvr0PkfCw6Qg_38 > div
 www.google.com##div:nth-of-type(38)
+www.google.com##.vNmQKb
 
 !--------GMAIL
 mail.google.com##.s1rbBe
@@ -534,6 +535,7 @@ gemini.google.com##.ng-star-inserted.adv-upsell.buttons-container
 gemini.google.com##.ng-star-inserted.top-bar-button
 gemini.google.com##.ng-star-inserted.mavatar-signed-in-get-app-button-container
 gemini.google.com##.x1dh4vrf.xmkeg23.x1y0btm7.x1m7r7os.x2ibuj.x6s0dn4.x1q0g3np.x78zum5.x1a2a7pz.x1njznff.x15y6zbp.x1enwfjw.x15fjmj3.x1blh4n1.xeuugli.x9f619
+gemini.google.com##.x1dh4vrf.xmkeg23.x1y0btm7.x1m7r7os.x2ibuj.xdt5ytf.x78zum5.x1a2a7pz.x1njznff.xh2tq4o.xeuugli.x9f619
 
 MISTRAL AI/LE CHAT
 chat.mistral.ai##.py-5.px-4.border-basic-gray-alpha-4.border-t.p-2.gap-2.flex-col.flex
