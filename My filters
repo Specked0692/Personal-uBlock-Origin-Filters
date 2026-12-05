@@ -493,15 +493,8 @@ www.perplexity.ai##.py-1.w-full.empty\:hidden > .overflow-hidden.w-full
 www.perplexity.ai##.md\:flex.items-center.flex-col.shrink-0.hidden
 
 CLAUDE AI
-claude.ai##.bg-neutral-30.pointer-events-auto.duration-150.transition-opacity.select-none.text-muted.sm\:font-base.font-small.text-center.pr-2\.5.pl-2.h-8.rounded-lg.gap-1\.5.items-center.inline-flex.ml-0\.5
-claude.ai##.flex-1.text-muted.items-center.min-w-0.flex
-claude.ai##.df-link-card.df-chrome-btn.px-0.w-control.aspect-square.\[\&\[data-initial-focus\]\:focus\]\:shadow-focus.focus-visible\:shadow-focus.aria-pressed\:text-accent.font-normal.text-primary.duration-fast.transition-shadow.disabled\:pointer-events-none.\[\&\:disabled\:not\(\[aria-busy\]\)\]\:opacity-disabled.text-body.font-sans.h-control.rounded.\[\&\[data-initial-focus\]\:focus\]\:outline-hidden.focus-visible\:outline-hidden.outline-none.border-0.data-\[disabled\]\:cursor-default.aria-disabled\:cursor-default.cursor-\[var\(--cds-cursor-interactive\)\].select-none.whitespace-nowrap.gap-1\.5.justify-center.items-center.shrink-0.inline-flex.isolate.relative.group\/btn.cds-reset
-claude.ai##.\@container.shadow-card-ring.text-primary.bg-surface-1.rounded-composer.px-md.text-body.font-sans.py-md.gap-xs.items-start.flex
-claude.ai##.bg-neutral-30.pointer-events-auto.duration-150.transition-opacity.select-none.text-muted.sm\:font-base.font-small.text-center.pr-2\.5.pl-2.h-control.rounded-lg.gap-1\.5.items-center.inline-flex.ml-0\.5
-claude.ai##.flex-col.flex.top-0.inset-x-0.absolute
-claude.ai##.flex-1.text-muted-as-secondary.items-center.min-w-0.flex.group\/chin-trail
-claude.ai##.flex-col.min-w-0.w-full.flex > .flex-col.min-w-0.w-full.flex > .h-0.relative
-claude.ai##.dock\:z-10.dock\:bottom-\[var\(--new-page-card-px\,0px\)\].dock\:sticky.dock\:w-\[calc\(100\%\+0\.5rem\)\].dock\:-mx-1.dock\:-mb-6.dock\:mt-auto.dock\:order-last.-z-10.relative > div
+claude.ai##._wuy0o._wuy04 > p
+claude.ai##._lvj0ye
 
 GROK
 grok.com##.py-2\.5.px-2.border-toggle-border.border-b.bg-background.gap-2.justify-between.items-center.flex.z-50.right-0.left-0.top-0.fixed
