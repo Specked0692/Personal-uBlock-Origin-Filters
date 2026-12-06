@@ -287,6 +287,14 @@ www.moneycontrol.com###fixedheader > .blp
 www.moneycontrol.com###bottom_sticky_menu
 www.moneycontrol.com##.mbottom.show-moblie.ads-320-250
 www.moneycontrol.com##.desk-hide
+www.moneycontrol.com##.close_ad_div
+www.moneycontrol.com###__next > div:nth-of-type(4)
+www.moneycontrol.com##.footer_sticky_ad
+www.moneycontrol.com##[href="https://www.moneycontrolpay.com/"]
+www.moneycontrol.com##li > [href="https://www.moneycontrol.com/credit-cards"]
+www.moneycontrol.com##.lt-section
+www.moneycontrol.com##.footer-wrapper-all
+www.moneycontrol.com##.bodyStyle_advbanner_wrap__92bDD
 
 TRIBUNE INDIA
 www.tribuneindia.com##.pref_src_main_container
